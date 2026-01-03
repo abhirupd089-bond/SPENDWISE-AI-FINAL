@@ -1,0 +1,8 @@
+{
+  "name": "SpendWise AI",
+  "description": "",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
